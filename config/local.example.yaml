@@ -1,0 +1,8 @@
+env: "local" #prod, dev
+storage_path: "./storage/storage.db" 
+http_server:
+  address: "localhost:8080"
+  timeout: 5s
+  idle_timeout: 60s
+  user: "your_username_here"
+  password: "your_password_here"

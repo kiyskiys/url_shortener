@@ -1,0 +1,15 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+/storage/*.db
+*.sqlite
+*.sqlite3
+
+/config/local.yaml
+/config/prod.yaml
+*.env
+
+.idea/
